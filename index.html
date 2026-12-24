@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Global Buyer Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <h2>Global Finder</h2>
+
+        <nav>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">Find Buyers</a>
+            <a href="#">Buyer Database</a>
+            <a href="#">Email Outreach</a>
+            <a href="#">Analytics</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Export Business</p>
+            <p>India → Worldwide</p>
+        </div>
+
+    </aside>
+    <main class="main-content">
+        <header class="header">
+
+            <div>
+                <h1>Dashboard</h1>
+                <p>Discover international buyers for Indian products.</p>
+            </div>
+
+            <div class="profile">
+                <span>🌍</span>
+                <span>Export Manager</span>
+            </div>
+
+        </header>
+        <section class="stats">
+
+            <div class="stat-card">
+                <p>Total Buyers</p>
+                <h2 id="totalBuyers">0</h2>
+                <span>Buyers in your database</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Verified Emails</p>
+                <h2 id="verifiedEmails">0</h2>
+                <span>Verified contacts</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Emails Sent</p>
+                <h2 id="emailsSent">0</h2>
+                <span>Outreach activity</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Interested Buyers</p>
+                <h2 id="interestedBuyers">0</h2>
+                <span>Potential customers</span>
+            </div>
+
+        </section>
+        <section class="search-section">
+
+            <h2>Find International Buyers</h2>
+
+            <p>Search for potential singing bowl buyers worldwide.</p>
+
+            <div class="search-form">
+
+                <input
+                    type="text"
+                    id="product"
+                    value="Singing Bowls"
+                    placeholder="Enter product name"
+                >
+
+                <select id="country">
+                    <option value="USA">United States</option>
+                    <option value="UK">United Kingdom</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Germany">Germany</option>
+                </select>
+
+                <button id="searchBtn">Search Buyers</button>
+
+            </div>
+
+        </section>
+
+        <section class="buyers-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Buyers</h2>
+                    <p>Your saved international business contacts.</p>
+                </div>
+
+                <button id="addBuyerBtn">+ Add Buyer</button>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Company Name</th>
+                            <th>Country</th>
+                            <th>Email</th>
+                            <th>Buyer Type</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="buyerTable">
+
+                        <tr>
+                            <td colspan="5">No buyers added yet.</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
